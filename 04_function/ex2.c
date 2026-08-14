@@ -30,6 +30,12 @@ int main()
     printf("is_prime1: %.3f\n",result1);
     printf("is_prime2: %.3f\n",result2);
     printf("is_prime3: %.3f\n",result3);
+    
+    // 2~100 사이의 수 중에 모든 소수 -> 에라토스테네스의 채
+    //for(int i=2;i<=100;i++)
+    // {
+    //     if(is_prime1(i)) printf("%d",i);
+    // }
 
     return 0;
 }

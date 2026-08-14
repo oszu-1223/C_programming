@@ -16,7 +16,7 @@ struct Student {
     struct Score score;
 };
 
-void print_student(struct Student s)
+void print_student(struct Student s);
 
 int main()
 {

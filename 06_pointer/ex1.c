@@ -44,11 +44,12 @@ int main()
 
     char *cptr=(char *)iptr;
     printf("%p, %p, %p\n",cptr,cptr+1,cptr+2);
+    printf("%d, %d, %d, %d\n",*cptr,*(cptr+1),*(cptr+2),*(cptr+3));
 
     return 0;
 }
 
-func()
+int *func()
 {
     static int a=10;
     return &a;

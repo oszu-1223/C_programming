@@ -60,4 +60,11 @@ int main()
         }
         printf("\n");
     }
+
+    int arr2[2][3][4];
+
+    printf("%d\n",sizeof(arr2)); // 96
+    printf("%d\n",sizeof(arr2[0])); // 48
+    printf("%d\n",sizeof(arr2[0][0])); // 16
+    printf("%d\n",sizeof(arr2[0][0][0])); // 4
 }
